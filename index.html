@@ -17,8 +17,8 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💛</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-C0YnZp3i.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BEtoNzhD.css">
+  <script type="module" crossorigin src="./assets/index-BNlnxwN7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CM48GFjQ.css">
 </head>
 <body>
 <div id="splash">
@@ -42,9 +42,13 @@
     <div class="logo" data-go="home"><span class="rk">💛</span> Kaan <em>&amp; Eda</em></div>
     <nav class="top" id="navTop"></nav>
     <div class="xp" id="xpBox">⭐ <span id="xpVal">0</span> XP <span class="lv" id="lvVal">Lv 1</span></div>
-    <button class="iconbtn" id="musBtn" title="Müzik">🎵</button>
+    <div class="xp dzchip" id="dzBox" data-go="love" title="Papatyaların">🌼 <span id="dzVal">0</span></div>
+    <button class="iconbtn" data-panel="themePanel" title="Arka plan">🎨</button>
+    <button class="iconbtn" id="musBtn" data-panel="musicPanel" title="Müzik">🎵</button>
     <button class="iconbtn" id="sndBtn" title="Ses">🔊</button>
   </div>
+  <div class="pop-panel" id="musicPanel"></div>
+  <div class="pop-panel" id="themePanel"></div>
 </header>
 
 <main>
@@ -53,17 +57,20 @@
       <div class="loading3d" id="load3d"><div class="spin"></div>Kaan &amp; Eda geliyor…</div>
       <div class="ov">
         <h1>Hey Eda! 👋<br><span class="grad">B1'e birlikte uçalım</span></h1>
-        <p>Kaan ve Eda seninle İngilizce konuşuyor. Harfleri tut, fırlat 🧲 · karakterlere dokun 👆 · konuları bitir, anılarımız açılsın 📸</p>
+        <p>Kaan ve Eda seninle İngilizce konuşuyor. Harfleri tut, fırlat 🧲 · Kaan'ın yüzüne dokun 💋 · konuları bitir, anılarımız açılsın 📸</p>
       </div>
       <div class="hint">🖐️ Küplere tut &amp; fırlat!</div>
       <div class="sub3d" id="heroSub"></div>
       <div class="ctl">
         <button class="btn" id="btnIntro">▶ Dinle<span class="lg"> (Kaan &amp; Eda)</span></button>
         <button class="btn yel" id="btnHearts">💖 Kalp<span class="lg"> yağdır</span></button>
+        <button class="btn" id="btnHug">🤗<span class="lg"> Sarıl</span></button>
+        <button class="btn" id="btnKiss">😘<span class="lg"> Öp</span></button>
         <button class="btn ghost" data-go="grammar">📚 Ders<span class="lg">e başla</span></button>
       </div>
     </div>
 
+    <div class="card love-teaser" data-go="love"><div class="lt-l"><span class="beat">💗</span></div><div class="lt-m"><b id="htDays">0</b> gündür birlikteyiz<small id="htSec">5 Haziran 2026'dan beri</small></div><div class="lt-r">🌼 Papatya falı · 🎟️ Kuponlar · 🎭 Tiyatro →</div></div>
     <div class="stats">
       <div class="card stat"><div class="n" id="stTopics">0</div><div class="l">📚 Konu bitti</div></div>
       <div class="card stat"><div class="n" id="stWords">0</div><div class="l">🧠 Kelime</div></div>
@@ -88,7 +95,7 @@
     <div id="gList">
       <h2 class="sec-title">📚 Gramer Konuları</h2>
       <p class="sec-sub">Her konuda önce Kaan &amp; Eda konuşuyor 🎬, sonra anlatım, hafıza hilesi ve mini test. %75+ = ✅ ve yeni bir anı 📸</p>
-      <div class="grid g3" id="topics"></div>
+      <div id="topics"></div>
     </div>
     <div id="gDetail" class="detail" style="display:none"></div>
   </section>
@@ -136,6 +143,7 @@
 
   <section class="page" id="p-exam"><div id="examBox"></div></section>
   <section class="page" id="p-review"><div id="reviewBox"></div></section>
+  <section class="page" id="p-love"><div id="loveBox"></div></section>
 
   <section class="page" id="p-album">
     <h2 class="sec-title">📸 Anılarımız</h2>
@@ -165,6 +173,6 @@
 
 <nav class="bottom" id="navBot"></nav>
 <div class="overlay" id="overlay"><div class="gbox card" id="gbox"></div></div>
-<footer>Kaan ❤️ Eda · Bu site sevgiyle, satır satır senin için yapıldı. Sen yaparsın, B1 senin! 🎓</footer>
+<footer>Kaan ❤️ Eda · Bu site sevgiyle, satır satır senin için yapıldı. Sen yaparsın, B1 senin! 🎓</footer>
 </body>
 </html>
