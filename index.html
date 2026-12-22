@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eda için A2 → B1 💛 Kaan & Eda ile İngilizce</title>
+<meta name="theme-color" content="#120b2e">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Kaan'dan Eda'ya: A2 → B1 İngilizce macerası 💛">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hakkixxx.github.io/kaan-eda-ingilizce/">
+<meta property="og:title" content="Sevgili Eda'ya 💌">
+<meta property="og:description" content="Kaan'dan, bütün kalbiyle: seninle B1'e birlikte uçalım ✈️">
+<meta property="og:image" content="https://hakkixxx.github.io/kaan-eda-ingilizce/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💛</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/index-C0YnZp3i.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BEtoNzhD.css">
+</head>
+<body>
+<div id="splash">
+  <div class="env">
+    <div class="back"></div>
+    <div class="paper">Sevgili Eda'ya 💌<small>Kaan'dan, bütün kalbiyle</small></div>
+    <div class="front"></div>
+    <div class="flap"></div>
+    <div class="seal">💗</div>
+  </div>
+  <div class="tap">Açmak için dokun 👆</div>
+</div>
+<div class="blobs" id="blobs"></div>
+<canvas id="confetti"></canvas>
+<div class="toast" id="toast"></div>
+<div class="react" id="react"><div class="rb" id="reactText"></div><img id="reactImg" alt=""></div>
+<div class="lightbox" id="lightbox"></div>
+
+<header>
+  <div class="bar">
+    <div class="logo" data-go="home"><span class="rk">💛</span> Kaan <em>&amp; Eda</em></div>
+    <nav class="top" id="navTop"></nav>
+    <div class="xp" id="xpBox">⭐ <span id="xpVal">0</span> XP <span class="lv" id="lvVal">Lv 1</span></div>
+    <button class="iconbtn" id="musBtn" title="Müzik">🎵</button>
+    <button class="iconbtn" id="sndBtn" title="Ses">🔊</button>
+  </div>
+</header>
+
+<main>
+  <section class="page on" id="p-home">
+    <div class="stage-wrap hero3d" id="heroStage">
+      <div class="loading3d" id="load3d"><div class="spin"></div>Kaan &amp; Eda geliyor…</div>
+      <div class="ov">
+        <h1>Hey Eda! 👋<br><span class="grad">B1'e birlikte uçalım</span></h1>
+        <p>Kaan ve Eda seninle İngilizce konuşuyor. Harfleri tut, fırlat 🧲 · karakterlere dokun 👆 · konuları bitir, anılarımız açılsın 📸</p>
+      </div>
+      <div class="hint">🖐️ Küplere tut &amp; fırlat!</div>
+      <div class="sub3d" id="heroSub"></div>
+      <div class="ctl">
+        <button class="btn" id="btnIntro">▶ Dinle<span class="lg"> (Kaan &amp; Eda)</span></button>
+        <button class="btn yel" id="btnHearts">💖 Kalp<span class="lg"> yağdır</span></button>
+        <button class="btn ghost" data-go="grammar">📚 Ders<span class="lg">e başla</span></button>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="card stat"><div class="n" id="stTopics">0</div><div class="l">📚 Konu bitti</div></div>
+      <div class="card stat"><div class="n" id="stWords">0</div><div class="l">🧠 Kelime</div></div>
+      <div class="card stat"><div class="n" id="stPhotos">0</div><div class="l">📸 Anı açıldı</div></div>
+      <div class="card stat"><div class="n" id="stStreak">0</div><div class="l">🔥 Günlük seri</div></div>
+    </div>
+
+    <div class="card wod" style="margin-bottom:22px;position:relative">
+      <div style="font-size:50px">💡</div>
+      <div style="flex:1;min-width:220px">
+        <div style="color:var(--mut);font-weight:800;font-size:13px;letter-spacing:1px">GÜNÜN KELİMESİ</div>
+        <div class="w" id="wodW">—</div>
+        <div id="wodT" style="color:var(--mut);font-size:18px"></div>
+      </div>
+      <button class="spk" id="wodS" style="width:54px;height:54px;font-size:24px">🔊</button>
+    </div>
+
+    <div class="grid g3" id="quick"></div>
+  </section>
+
+  <section class="page" id="p-grammar">
+    <div id="gList">
+      <h2 class="sec-title">📚 Gramer Konuları</h2>
+      <p class="sec-sub">Her konuda önce Kaan &amp; Eda konuşuyor 🎬, sonra anlatım, hafıza hilesi ve mini test. %75+ = ✅ ve yeni bir anı 📸</p>
+      <div class="grid g3" id="topics"></div>
+    </div>
+    <div id="gDetail" class="detail" style="display:none"></div>
+  </section>
+
+  <section class="page" id="p-vocab">
+    <h2 class="sec-title">🧠 Kelime Kartları</h2>
+    <p class="sec-sub">Kartı çevir. Biliyorsan ✅, bilmiyorsan 🔁. Klavye: Boşluk = çevir, ← →</p>
+    <div id="themes" style="margin-bottom:20px;text-align:center"></div>
+    <div class="deck">
+      <div class="bar-prog"><i id="fcProg"></i></div>
+      <div class="fc" id="fc"><div class="in"><div class="f"><span id="fcF">…</span><small>dokun ve çevir 👆</small></div><div class="bk"><span id="fcB">…</span><small id="fcBs"></small></div></div></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+        <button class="btn red" id="fcNo">🔁 Tekrar</button>
+        <button class="spk" id="fcSpk" style="width:52px;height:52px;font-size:22px">🔊</button>
+        <button class="btn green" id="fcYes">✅ Biliyorum</button>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <button class="btn ghost sm" id="fcDir">🔄 Yön: EN → TR</button>
+        <button class="btn ghost sm" id="fcListBtn">📋 Listeyi göster</button>
+      </div>
+    </div>
+    <div class="wordlist" id="wordlist" style="display:none"></div>
+  </section>
+
+  <section class="page" id="p-verbs">
+    <h2 class="sec-title">⚡ Düzensiz Fiiller</h2>
+    <p class="sec-sub">Fiilleri tek tek değil, ses aileleri halinde ezberle. Sonra gizle-göster ile kendini test et!</p>
+    <div class="grid g3" id="vgroups" style="margin-bottom:28px"></div>
+    <div class="card">
+      <div class="vtools">
+        <input id="vsearch" placeholder="🔍 Fiil ara (İngilizce ya da Türkçe)…">
+        <button class="btn ghost sm" id="hideV2">🙈 V2'yi gizle</button>
+        <button class="btn ghost sm" id="hideV3">🙈 V3'ü gizle</button>
+        <button class="btn ghost sm" id="hideTr">🙈 Türkçeyi gizle</button>
+      </div>
+      <div style="overflow-x:auto"><table><thead><tr><th></th><th>V1</th><th>V2 (Past)</th><th>V3 (Perfect)</th><th>Türkçe</th></tr></thead><tbody id="vtable"></tbody></table></div>
+    </div>
+  </section>
+
+  <section class="page" id="p-games">
+    <h2 class="sec-title">🎮 Oyunlar</h2>
+    <p class="sec-sub">Oynadıkça XP kazan, rekorunu kır. Kaan &amp; Eda seni izliyor 👀</p>
+    <div class="grid g3" id="gameCards"></div>
+  </section>
+
+  <section class="page" id="p-exam"><div id="examBox"></div></section>
+  <section class="page" id="p-review"><div id="reviewBox"></div></section>
+
+  <section class="page" id="p-album">
+    <h2 class="sec-title">📸 Anılarımız</h2>
+    <p class="sec-sub">Her bitirdiğin konu bir anımızı açar. Fotoğrafları tut, salla, dokun 💞</p>
+    <div class="album-wrap" id="albumWrap"><div class="tip">🖐️ Polaroidleri tutup sallayabilirsin · dokun = büyüt</div></div>
+    <h2 class="sec-title" style="margin-top:34px">🏛️ Aşk Müzesi</h2>
+    <p class="sec-sub">Gerçek fotoğraflarımızdan yapılmış 3D heykeller. Fareyi gezdir, izle 👀</p>
+    <div class="stage-wrap museum3d" id="museumStage">
+      <div class="loading3d"><div class="spin"></div>Heykeller yerleştiriliyor…</div>
+      <div class="plaq" style="left:8%">Kaan<small>"Eda'nın en büyük hayranı" · 2026</small></div>
+      <div class="plaq" style="right:8%">Eda<small>"Başyapıt" · paha biçilemez</small></div>
+    </div>
+    <h2 class="sec-title" style="margin-top:34px">💌 Mektup</h2>
+    <div style="position:relative" id="letterBox"></div>
+  </section>
+
+  <section class="page" id="p-write">
+    <h2 class="sec-title">✍️ Yazma &amp; Konuşma</h2>
+    <p class="sec-sub">Writing ve speaking kısmında puan getiren hazır kalıplar. 🔊 ile telaffuzu dinle.</p>
+    <div id="phrases"></div>
+    <div class="card" style="margin-top:20px">
+      <h3 style="font-size:22px;margin-bottom:10px">📄 Örnek A2 E-posta (Eda'nın tatili)</h3>
+      <div class="explain" id="sampleMail"></div>
+    </div>
+  </section>
+</main>
+
+<nav class="bottom" id="navBot"></nav>
+<div class="overlay" id="overlay"><div class="gbox card" id="gbox"></div></div>
+<footer>Kaan ❤️ Eda · Bu site sevgiyle, satır satır senin için yapıldı. Sen yaparsın, B1 senin! 🎓</footer>
+</body>
+</html>
