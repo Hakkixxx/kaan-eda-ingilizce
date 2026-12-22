@@ -3,22 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Eda için A2 → B1 💛 Kaan & Eda ile İngilizce</title>
+<title>Eda için A2 finali 💛 Kaan & Eda ile İngilizce</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Eda İngilizce">
 <meta name="theme-color" content="#120b2e">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Kaan'dan Eda'ya: A2 → B1 İngilizce macerası 💛">
+<meta name="description" content="Kaan'dan Eda'ya: A2 finaline hazırlık 💛">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hakkixxx.github.io/kaan-eda-ingilizce/">
 <meta property="og:title" content="Sevgili Eda'ya 💌">
-<meta property="og:description" content="Kaan'dan, bütün kalbiyle: seninle B1'e birlikte uçalım ✈️">
+<meta property="og:description" content="Kaan'dan, bütün kalbiyle: A2 finaline birlikte hazırlanalım 💛">
 <meta property="og:image" content="https://hakkixxx.github.io/kaan-eda-ingilizce/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💛</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-BNlnxwN7.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CM48GFjQ.css">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Grenze+Gotisch:wght@500;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/index-DaOGyk_o.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-mLEuHceD.css">
 </head>
 <body>
 <div id="splash">
@@ -46,6 +50,7 @@
     <button class="iconbtn" data-panel="themePanel" title="Arka plan">🎨</button>
     <button class="iconbtn" id="musBtn" data-panel="musicPanel" title="Müzik">🎵</button>
     <button class="iconbtn" id="sndBtn" title="Ses">🔊</button>
+    <button class="iconbtn" data-go="settings" title="Ayarlar">⚙️</button>
   </div>
   <div class="pop-panel" id="musicPanel"></div>
   <div class="pop-panel" id="themePanel"></div>
@@ -56,8 +61,8 @@
     <div class="stage-wrap hero3d" id="heroStage">
       <div class="loading3d" id="load3d"><div class="spin"></div>Kaan &amp; Eda geliyor…</div>
       <div class="ov">
-        <h1>Hey Eda! 👋<br><span class="grad">B1'e birlikte uçalım</span></h1>
-        <p>Kaan ve Eda seninle İngilizce konuşuyor. Harfleri tut, fırlat 🧲 · Kaan'ın yüzüne dokun 💋 · konuları bitir, anılarımız açılsın 📸</p>
+        <h1>Hey Eda! 👋<br><span class="grad">Önce A2 finali</span></h1>
+        <p>Her gün kısa bir rota. Kaan'ın yüzüne dokun 💋, küpleri fırlat 🧲, konuları bitirdikçe anılarımız açılsın 📸</p>
       </div>
       <div class="hint">🖐️ Küplere tut &amp; fırlat!</div>
       <div class="sub3d" id="heroSub"></div>
@@ -66,10 +71,12 @@
         <button class="btn yel" id="btnHearts">💖 Kalp<span class="lg"> yağdır</span></button>
         <button class="btn" id="btnHug">🤗<span class="lg"> Sarıl</span></button>
         <button class="btn" id="btnKiss">😘<span class="lg"> Öp</span></button>
-        <button class="btn ghost" data-go="grammar">📚 Ders<span class="lg">e başla</span></button>
+        <button class="btn ghost" data-go="night">🦇<span class="lg"> Gece Okulu</span></button>
       </div>
     </div>
 
+    <div id="todayBox"></div>
+    <button class="night-teaser" data-go="night"><span class="ntz-m" aria-hidden="true"></span><span class="ntz-t"><b>Ravenmoor Night School</b><small>Vampirli hikâye, 3D kadro, gece denemesi ve The Vampire Diaries fan köşesi</small></span><span class="ntz-g">Gir →</span></button>
     <div class="card love-teaser" data-go="love"><div class="lt-l"><span class="beat">💗</span></div><div class="lt-m"><b id="htDays">0</b> gündür birlikteyiz<small id="htSec">5 Haziran 2026'dan beri</small></div><div class="lt-r">🌼 Papatya falı · 🎟️ Kuponlar · 🎭 Tiyatro →</div></div>
     <div class="stats">
       <div class="card stat"><div class="n" id="stTopics">0</div><div class="l">📚 Konu bitti</div></div>
@@ -88,13 +95,12 @@
       <button class="spk" id="wodS" style="width:54px;height:54px;font-size:24px">🔊</button>
     </div>
 
-    <div class="grid g3" id="quick"></div>
   </section>
 
   <section class="page" id="p-grammar">
     <div id="gList">
       <h2 class="sec-title">📚 Gramer Konuları</h2>
-      <p class="sec-sub">Her konuda önce Kaan &amp; Eda konuşuyor 🎬, sonra anlatım, hafıza hilesi ve mini test. %75+ = ✅ ve yeni bir anı 📸</p>
+      <p class="sec-sub">Önce 5 saniyelik özet, sonra ayrıntı ve mini test. %75 ve üstü = ✅ ve yeni bir anı 📸</p>
       <div id="topics"></div>
     </div>
     <div id="gDetail" class="detail" style="display:none"></div>
@@ -141,6 +147,12 @@
     <div class="grid g3" id="gameCards"></div>
   </section>
 
+  <section class="page" id="p-study"><div id="studyBox"></div></section>
+  <section class="page" id="p-read"><div id="readBox"></div></section>
+  <section class="page" id="p-listen"><div id="listenBox"></div></section>
+  <section class="page" id="p-night"><div id="nightBox"></div></section>
+  <section class="page" id="p-progress"><div id="progressBox"></div></section>
+  <section class="page" id="p-settings"><div id="settingsBox"></div></section>
   <section class="page" id="p-exam"><div id="examBox"></div></section>
   <section class="page" id="p-review"><div id="reviewBox"></div></section>
   <section class="page" id="p-love"><div id="loveBox"></div></section>
@@ -162,7 +174,8 @@
 
   <section class="page" id="p-write">
     <h2 class="sec-title">✍️ Yazma &amp; Konuşma</h2>
-    <p class="sec-sub">Writing ve speaking kısmında puan getiren hazır kalıplar. 🔊 ile telaffuzu dinle.</p>
+    <p class="sec-sub">Önce yaz ve söyle. Takılırsan aşağıdaki hazır kalıplara bak.</p>
+    <div id="writeBox"></div><h3 class="sub">🧰 Hazır kalıplar</h3>
     <div id="phrases"></div>
     <div class="card" style="margin-top:20px">
       <h3 style="font-size:22px;margin-bottom:10px">📄 Örnek A2 E-posta (Eda'nın tatili)</h3>
@@ -173,6 +186,6 @@
 
 <nav class="bottom" id="navBot"></nav>
 <div class="overlay" id="overlay"><div class="gbox card" id="gbox"></div></div>
-<footer>Kaan ❤️ Eda · Bu site sevgiyle, satır satır senin için yapıldı. Sen yaparsın, B1 senin! 🎓</footer>
+<footer>Kaan ❤️ Eda · Bu site sevgiyle, satır satır senin için yapıldı. Önce A2, sonra B1, sonra bilgisayar mühendisi Eda. 🎓</footer>
 </body>
 </html>
