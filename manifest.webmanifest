@@ -1,14 +1,74 @@
 {
-  "name": "Eda için İngilizce",
-  "short_name": "Eda İngilizce",
-  "lang": "tr",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#120b2e",
-  "theme_color": "#120b2e",
-  "icons": [
-    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
-  ]
+ "id": "./",
+ "name": "Eda için İngilizce",
+ "short_name": "Eda İngilizce",
+ "description": "Kaan'dan Eda'ya: A2 finaline hazırlık",
+ "lang": "tr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#120b2e",
+ "theme_color": "#120b2e",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "./icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "./icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "./icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "./icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Tekrar",
+   "url": "./#review",
+   "icons": [
+    {
+     "src": "./icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Adada söyle",
+   "url": "./#say",
+   "icons": [
+    {
+     "src": "./icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Deneme sınavı",
+   "url": "./#exam",
+   "icons": [
+    {
+     "src": "./icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
 }
